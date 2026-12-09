@@ -6,18 +6,18 @@ const votiTrentesimi = [18, 24, 27, 30, 21];
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio:un nuovo array
+  Metodo: map
+  Restituisce:valore numerico
 
   STEPS
-  1 -
-  2 -
-  3 -
+  1 -creiamo la costante
+  2 -facciamo il calcolo
+  3 -mostraimo il calcolo
 */
 
 // # Il tuo codice
-
-
+const votiDecimi = votiTrentesimi.map(voti => voti / 3);
+console.log(votiDecimi);
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
