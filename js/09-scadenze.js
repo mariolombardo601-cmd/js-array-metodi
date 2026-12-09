@@ -25,7 +25,7 @@ if (posizione === -1) {
 } else {
   console.log(`Il documento ${posizione + 1} scade tra ${giorniAllaScadenza[posizione]} giorni`);
 }
-// Il documento 3 scade tra 5 giorni
+
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
