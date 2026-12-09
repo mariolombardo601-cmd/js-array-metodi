@@ -7,18 +7,27 @@ const sogliaAllarme = 15;
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio:mostrare un errore in caso si superi una soglia 
+  Metodo:usando il foreach
+  Restituisce:errore sopra il 15 il valore dell'array e il giorno ripettivo 
 
   STEPS
-  1 -
-  2 -
-  3 -
+  1 -mostriamo prima il giorno e l'indice 
+  2 -se ci dovesse essere il supermaneto della soglia mostreremo con il console warn 
+  3 -senno i giorni e il rispettivo valore senza nessuna variazione
 */
 
 // # Il tuo codice
 
+consumiKwh.forEach((consumo, indice) => {
+  const giorno = indice + 1;
+
+  if (consumo > sogliaAllarme) {
+    console.warn(`Giorno ${giorno}: ${consumo} kWh, consumo alto!`);
+  } else {
+    console.log(`Giorno ${giorno}: ${consumo} kWh`);
+  }
+});
 
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
