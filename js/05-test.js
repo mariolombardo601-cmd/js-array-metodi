@@ -6,18 +6,19 @@ const esitiTest = [true, true, false, true];
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio:inserire il risultato in una nuova costate
+  Metodo:every 
+  Restituisce: una stringa con valore vero o falso
 
   STEPS
-  1 -
-  2 -
-  3 -
+  1 -creiamo la costante e mettiamo che il risultato venga visualizzato nella costante
+  2 -con every vediamo se la condizionee evera o falsa
+  3 -mostraimo a schermo il risultato generale 
 */
 
 // # Il tuo codice
 
-
+const tuttiSuperati = esitiTest.every(esito => esito === true);
+console.log(tuttiSuperati);
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
