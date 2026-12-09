@@ -6,18 +6,18 @@ const nomiIscritti = ['Al', 'Ugo', 'Marta', 'Federico', 'Lia', 'Giovanni', 'Elen
 
 /*
   QUALE METODO? (una risposta per ogni domanda della traccia)
-  Voglio:
-  Metodo:
-  Restituisce:
+  Voglio:un nuovo array 
+  Metodo:filter
+  Restituisce: nuovo array
 
   STEPS
-  1 -
-  2 -
-  3 -
+  1 -creiamo al costante
+  2 -filtrimamo i nomi
+  3 -mostraimo in console solo i nomi che rientrano nelle lunghezze
 */
 
 // # Il tuo codice
-
-
+const nomiPerIlBadge = nomiIscritti.filter(nome => nome.length >= 3 && nome.length <= 5);
+console.log(nomiPerIlBadge);
 // # Le prove: una riga di console.log per ogni caso di "Come verifichi"
 
